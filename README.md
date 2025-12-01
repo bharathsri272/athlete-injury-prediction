@@ -1,13 +1,13 @@
 # 🏥 Sports Injury Prediction Model  
-**Predicting the likelihood of athlete injury in the next season using machine learning.**
 
-This project develops a complete machine learning pipeline to analyze athlete performance and wellness metrics, engineer features, train multiple models, tune hyperparameters, compare performance, and deploy an interactive **Streamlit web app** that allows users to generate predictions.
+## 🚀 Live Demo — Streamlit App  
+Try the interactive injury risk predictor here:
 
----
+👉 **[Open the Live App](https://athlete-injury-prediction-dwaxhn5kc3eef537eymsrv.streamlit.app/)**
 
-## 🚀 Streamlit Web App (Coming Soon)
-A deployed web app will be available here after deployment.  
-**(Placeholder — will update after deployment)**
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://athlete-injury-prediction-dwaxhn5kc3eef537eymsrv.streamlit.app/)
+
+Predict athlete injury risk using a Random Forest Classifier model trained on physical performance, wellness, and training load metrics.
 
 ---
 
