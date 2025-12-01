@@ -1,0 +1,92 @@
+# -------------------------
+# Python / ML Project Ignore
+# -------------------------
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+*.pkl
+*.joblib
+
+# Model files (optional; comment out to keep tracked)
+# models/*.pkl
+# models/*.joblib
+
+# -------------------------
+# Streamlit Ignore
+# -------------------------
+
+.streamlit/
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+logs/
+nohup.out
+
+# -------------------------
+# macOS System Files
+# -------------------------
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with two 
+Icon
+
+
+# -------------------------
+# Editor Config Files
+# -------------------------
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# -------------------------
+# Data Files (optional)
+# -------------------------
+
+# Uncomment if you never want raw datasets committed:
+# data/*.csv
+# data/*.xlsx
+
+# -------------------------
+# OS / Misc
+# -------------------------
+
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# -------------------------
+# Streamlit Deployment Ignore
+# -------------------------
+
+secrets.toml
+
+# pyenv
+.python-version
