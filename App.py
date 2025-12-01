@@ -89,6 +89,7 @@ st.dataframe(input_data)
 try:
     scaler = joblib.load("models/scaler.pkl")
     input_data_scaled = input_data.copy()
+    st.write("DEBUG — Columns in input_data_scaled:", input_data_scaled.columns.tolist())
     continuous_cols = [
         'Age','Height_cm','Weight_kg','Knee_Strength_Score','Hamstring_Flexibility',
         'Reaction_Time_ms','Balance_Test_Score','Sprint_Speed_10m_s','Agility_Score',
